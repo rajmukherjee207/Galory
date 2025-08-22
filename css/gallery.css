@@ -1,0 +1,45 @@
+.filter-item {
+    display: none;
+}
+
+.filter-item.show {
+    display: block;
+}
+  .filter-btn {
+    border-radius: 30px !important;
+    padding: 10px 28px !important;
+    font-size: 1rem !important;
+    font-weight: 500;
+    min-width: 120px;
+}
+.filter-btn {
+  min-width: 180px;
+  text-align: center;
+}
+.card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Responsive image height for tablets */
+@media (max-width: 1200px) {
+  .card-img-top {
+    height: 180px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .card-img-top {
+    height: 140px;
+  }
+}
+
+/* Responsive image height for mobile */
+@media (max-width: 575.98px) {
+  .card-img-top {
+    height: 100px;
+  }
+}
+
